@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["gpui/gpui-counter"]
+
+[workspace.dependencies]
+gpui = "0.2.2"
